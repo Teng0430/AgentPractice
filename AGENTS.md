@@ -4,7 +4,7 @@ This will govern the general behaviour of the agent.
 
 ## Format
 
-- Filename should be 'tool-check.s1'
+- Filename should be `tool-check.ps1`
 - Follow this logging display:
 
 '''bash

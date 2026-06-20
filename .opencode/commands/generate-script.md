@@ -24,3 +24,5 @@ Create Variables for tool listing and for pass and fail flag.
 - Check 'node'first.
 - Check if the tool in npm then if fails run 'Set-ExecutionPolicy RemoteSigned -Scope CurrentUser'
 - If check failed, install the tool.
+- For uv installation use this: 'powershell -c "irm https://astral.sh/uv/install.ps1 | iex"'
+- When tool in installing, display the log on screen to identify the progress or if installation was completed.
